@@ -1,0 +1,39 @@
+﻿ID,Marka,Model,Fiyat (TL),RAM,Hafiza,Batarya,URL,Kategori,Fiyat_Subat,Fiyat_Mart
+VATAN-APPLE-1,Apple,iPhone 17 Pro Max 256 GB Akıllı Telefon Kozmik Turuncu,119999.0,8 GB,256 GB,3900 mAh,https://www.vatanbilgisayar.com/apple/cep-telefonu-modelleri/,Telefon,123598.97,119999.0
+VATAN-APPLE-2,Apple,iPhone 15 128 Gb Akıllı Telefon Mavi,50499.0,6 GB,128 GB,3900 mAh,https://www.vatanbilgisayar.com/apple/cep-telefonu-modelleri/,Telefon,52013.97,50499.0
+VATAN-APPLE-3,Apple,iPhone 17 Pro Max 256 GB Akıllı Telefon Abis,119999.0,8 GB,256 GB,3900 mAh,https://www.vatanbilgisayar.com/apple/cep-telefonu-modelleri/,Telefon,123598.97,119999.0
+VATAN-APPLE-4,Apple,iPhone 16 128 GB Akıllı Telefon Beyaz,60499.0,6 GB,128 GB,3900 mAh,https://www.vatanbilgisayar.com/apple/cep-telefonu-modelleri/,Telefon,62313.97,60499.0
+VATAN-APPLE-5,Apple,iPhone 15 128 Gb Akıllı Telefon Siyah,50499.0,6 GB,128 GB,3900 mAh,https://www.vatanbilgisayar.com/apple/cep-telefonu-modelleri/,Telefon,52013.97,50499.0
+VATAN-SAMSUNG-1,Samsung,Samsung Galaxy S25 FE 5G 8/256 Gb Akıllı Telefon Gece Siyahı,35499.0,8 GB,256 GB,4500 mAh,https://www.vatanbilgisayar.com/samsung/cep-telefonu-modelleri/,Telefon,36563.97,35499.0
+VATAN-SAMSUNG-2,Samsung,Samsung Galaxy A36 5G 8/256 GB Akıllı Telefon Gri,20499.0,8 GB,256 GB,4500 mAh,https://www.vatanbilgisayar.com/samsung/cep-telefonu-modelleri/,Telefon,21113.97,20499.0
+VATAN-SAMSUNG-3,Samsung,Samsung Galaxy A36 5G 8/256 GB Akıllı Telefon Siyah,20499.0,8 GB,256 GB,4500 mAh,https://www.vatanbilgisayar.com/samsung/cep-telefonu-modelleri/,Telefon,21113.97,20499.0
+VATAN-SAMSUNG-4,Samsung,Samsung Galaxy A07 4/128 Gb Akıllı Telefon Siyah,8299.0,4 GB,128 GB,4500 mAh,https://www.vatanbilgisayar.com/samsung/cep-telefonu-modelleri/,Telefon,8547.97,8299.0
+VATAN-SAMSUNG-5,Samsung,Samsung Galaxy A17 5G 8/256 Gb Akıllı Telefon Siyah,14499.0,8 GB,256 GB,4500 mAh,https://www.vatanbilgisayar.com/samsung/cep-telefonu-modelleri/,Telefon,14933.97,14499.0
+VATAN-XIAOMI-1,Xiaomi,Xiaomi Redmi 15C 8+256GB Siyah Akıllı Telefon,9499.0,8 GB,256 GB,5000 mAh,https://www.vatanbilgisayar.com/xiaomi/cep-telefonu-modelleri/,Telefon,9783.97,9499.0
+VATAN-XIAOMI-2,Xiaomi,Xiaomi Redmi 15 8+256GB Siyah Akıllı Telefon,11499.0,8 GB,256 GB,5000 mAh,https://www.vatanbilgisayar.com/xiaomi/cep-telefonu-modelleri/,Telefon,11843.97,11499.0
+VATAN-XIAOMI-3,Xiaomi,Xiaomi Redmi Note 15 8+256GB Akıllı Telefon Mavi,14999.0,8 GB,256 GB,5000 mAh,https://www.vatanbilgisayar.com/xiaomi/cep-telefonu-modelleri/,Telefon,15448.97,14999.0
+VATAN-XIAOMI-4,Xiaomi,Xiaomi Redmi 15 8+256GB Titanyum Gri Akıllı Telefon,11499.0,8 GB,256 GB,5000 mAh,https://www.vatanbilgisayar.com/xiaomi/cep-telefonu-modelleri/,Telefon,11843.97,11499.0
+VATAN-XIAOMI-5,Xiaomi,Xiaomi Redmi 15C 8+256GB Mavi Akıllı Telefon,9499.0,8 GB,256 GB,5000 mAh,https://www.vatanbilgisayar.com/xiaomi/cep-telefonu-modelleri/,Telefon,9783.97,9499.0
+VATAN-HUAWEI-1,Huawei,Huawei Nova 14 Pro 12/512GB Akıllı Telefon Siyah,34999.0,12 GB,512 GB,4500 mAh,https://www.vatanbilgisayar.com/huawei/cep-telefonu-modelleri/,Telefon,36048.97,34999.0
+VATAN-HUAWEI-2,Huawei,Huawei Nova 14 Pro 12/512GB Akıllı Telefon Kristal Mavi,34999.0,12 GB,512 GB,4500 mAh,https://www.vatanbilgisayar.com/huawei/cep-telefonu-modelleri/,Telefon,36048.97,34999.0
+VATAN-HUAWEI-3,Huawei,Huawei Mate x7,117999.0,8 GB,128 GB,4500 mAh,https://www.vatanbilgisayar.com/huawei/cep-telefonu-modelleri/,Telefon,121538.97,117999.0
+VATAN-OPPO-1,Oppo,Oppo A5 4G 8/256 Akıllı Telefon Mistik Beyaz,13999.0,8 GB,128 GB,4800 mAh,https://www.vatanbilgisayar.com/oppo/cep-telefonu-modelleri/,Telefon,14418.97,13999.0
+VATAN-OPPO-2,Oppo,Oppo A5 5G 8/256 Akıllı Telefon Aurora Yeşil,18499.0,8 GB,128 GB,4800 mAh,https://www.vatanbilgisayar.com/oppo/cep-telefonu-modelleri/,Telefon,19053.97,18499.0
+VATAN-OPPO-3,Oppo,Oppo A5 4G 8/256 Akıllı Telefon Aurora Yeşil,13999.0,8 GB,128 GB,4800 mAh,https://www.vatanbilgisayar.com/oppo/cep-telefonu-modelleri/,Telefon,14418.97,13999.0
+VATAN-OPPO-4,Oppo,Oppo Reno14F 5G 12/256 GB Akıllı Telefon Işıltılı Yeşil,28999.0,12 GB,256 GB,4800 mAh,https://www.vatanbilgisayar.com/oppo/cep-telefonu-modelleri/,Telefon,29868.97,28999.0
+VATAN-OPPO-5,Oppo,Oppo A5 4G 6/128 Akıllı Telefon Mistik Beyaz,11499.0,8 GB,128 GB,4800 mAh,https://www.vatanbilgisayar.com/oppo/cep-telefonu-modelleri/,Telefon,11843.97,11499.0
+VATAN-VIVO-1,Vivo,Vivo V60 Lite 5G 12/256GB Akıllı Telefon Siyah,24999.0,12 GB,256 GB,4600 mAh,https://www.vatanbilgisayar.com/vivo/cep-telefonu-modelleri/,Telefon,25748.97,24999.0
+VATAN-VIVO-2,Vivo,Vivo Y04  4 GB + 128 GB Akıllı Telefon Yeşil,9999.0,8 GB,4 GB,4600 mAh,https://www.vatanbilgisayar.com/vivo/cep-telefonu-modelleri/,Telefon,10298.97,9999.0
+VATAN-VIVO-3,Vivo,Vivo V60 Lite 5G 12/256GB Akıllı Telefon Mavi,24999.0,12 GB,256 GB,4600 mAh,https://www.vatanbilgisayar.com/vivo/cep-telefonu-modelleri/,Telefon,25748.97,24999.0
+VATAN-VIVO-4,Vivo,Vivo Y04  4 GB + 128 GB Akıllı Telefon Altın,9999.0,8 GB,4 GB,4600 mAh,https://www.vatanbilgisayar.com/vivo/cep-telefonu-modelleri/,Telefon,10298.97,9999.0
+VATAN-VIVO-5,Vivo,Vivo Y29 8/256 Gb Akıllı Telefon Beyaz,15999.0,8 GB,256 GB,4600 mAh,https://www.vatanbilgisayar.com/vivo/cep-telefonu-modelleri/,Telefon,16478.97,15999.0
+VATAN-REALME-1,Realme,iPhone 17 Pro Max 256 GB Akıllı Telefon Kozmik Turuncu,119999.0,8 GB,256 GB,5000 mAh,https://www.vatanbilgisayar.com/realme/cep-telefonu-modelleri/,Telefon,123598.97,119999.0
+VATAN-REALME-2,Realme,iPhone 15 128 Gb Akıllı Telefon Mavi,50499.0,8 GB,128 GB,5000 mAh,https://www.vatanbilgisayar.com/realme/cep-telefonu-modelleri/,Telefon,52013.97,50499.0
+VATAN-REALME-3,Realme,iPhone 17 Pro Max 256 GB Akıllı Telefon Abis,119999.0,8 GB,256 GB,5000 mAh,https://www.vatanbilgisayar.com/realme/cep-telefonu-modelleri/,Telefon,123598.97,119999.0
+VATAN-REALME-4,Realme,iPhone 16 128 GB Akıllı Telefon Beyaz,60499.0,8 GB,128 GB,5000 mAh,https://www.vatanbilgisayar.com/realme/cep-telefonu-modelleri/,Telefon,62313.97,60499.0
+VATAN-REALME-5,Realme,Samsung Galaxy S25 FE 5G 8/256 Gb Akıllı Telefon Gece Siyahı,35499.0,8 GB,256 GB,5000 mAh,https://www.vatanbilgisayar.com/realme/cep-telefonu-modelleri/,Telefon,36563.97,35499.0
+VATAN-HONOR-1,Honor,Honor 400 12 + 256 GB Akıllı Telefon Siyah,25999.0,8 GB,256 GB,5000 mAh,https://www.vatanbilgisayar.com/honor/cep-telefonu-modelleri/,Telefon,26778.97,25999.0
+VATAN-HONOR-2,Honor,Honor Magic 8 Lite 5G  8 + 512 GB Akıllı Telefon Siyah,27999.0,8 GB,512 GB,5000 mAh,https://www.vatanbilgisayar.com/honor/cep-telefonu-modelleri/,Telefon,28838.97,27999.0
+VATAN-HONOR-3,Honor,Honor 400 12 + 256 GB Akıllı Telefon Altın,25999.0,8 GB,256 GB,5000 mAh,https://www.vatanbilgisayar.com/honor/cep-telefonu-modelleri/,Telefon,26778.97,25999.0
+VATAN-HONOR-4,Honor,Honor Magic 8 Lite 5G  8 + 512 GB Akıllı Telefon Kırmızı,27999.0,8 GB,512 GB,5000 mAh,https://www.vatanbilgisayar.com/honor/cep-telefonu-modelleri/,Telefon,28838.97,27999.0
+VATAN-HONOR-5,Honor,Honor 400 12 + 256 GB Akıllı Telefon Gümüş,25999.0,8 GB,256 GB,5000 mAh,https://www.vatanbilgisayar.com/honor/cep-telefonu-modelleri/,Telefon,26778.97,25999.0
